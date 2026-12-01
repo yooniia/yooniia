@@ -49,6 +49,12 @@ Seoul Women's University · Information Security
 
 `Web Security` · `Fuzzing` · `LLM & RAG` · `Data Privacy` · `Digital Forensics`
 
+## Certifications & Assessments
+
+| Certification / Assessment | Level |
+| :--- | :---: |
+| TOPCIT | Level 3 (수준 3) |
+
 ## Awards
 
 | Year | Award |
