@@ -16,7 +16,7 @@ Seoul Women's University · Information Security
 
 - 서울여자대학교 정보보호학과 (2022.03 – 2027.02 졸업 예정)
 - 웹 애플리케이션 취약점 분석 및 보안 자동화 연구
-- LLM 기반 Fuzzing, 개인정보보호 및 양자내성암호(ML-KEM)에 관심
+- LLM 기반 취약점 탐지 자동화 및 개인정보보호 기술에 관심
 
 ## Tech Stack
 
