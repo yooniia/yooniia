@@ -1,6 +1,6 @@
 <div align="center">
 
-# Huiae Yoon | 윤희애
+# Huiae Yoon | 윤희애 | yooniia
 
 **Information Security · Software Development**
 
@@ -47,7 +47,7 @@ Seoul Women's University · Information Security
 
 ## Research Interests
 
-`Web Security` · `Fuzzing` · `LLM & RAG` · `Data Privacy` · `Digital Forensics` · `PQC`
+`Web Security` · `Fuzzing` · `LLM & RAG` · `Data Privacy` · `Digital Forensics`
 
 ## Awards
 
